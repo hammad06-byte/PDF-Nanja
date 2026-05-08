@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free PDF Tools Online — PDF Ninja | Merge, Split, Compress & More</title>
+  <meta name="description" content="PDF Ninja offers 6 powerful free PDF tools online — merge, split, compress, convert, rotate, and add watermarks to PDF files instantly. No signup, no install, 100% browser-based and secure.">
+  <meta name="keywords" content="free pdf tools, pdf tools online, merge pdf free, split pdf online, compress pdf, pdf to word free, rotate pdf, pdf watermark, free pdf editor online">
+  <meta property="og:title" content="Free PDF Tools Online — PDF Ninja">
+  <meta property="og:description" content="Merge, split, compress, convert PDF files free online. No signup required.">
+  <link rel="canonical" href="https://pdfninja.com/">
+  
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- Libraries -->
+  <script src="https://unpkg.com/pdf-lib/dist/pdf-lib.min.js"></script>
+  <script src="https://unpkg.com/@pdf-lib/fontkit/dist/fontkit.umd.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <nav>
+        <a href="index.html" class="logo">
+          <svg viewBox="0 0 100 100">
+            <path d="M50 5 L95 50 L50 95 L5 50 Z" fill="none" stroke="currentColor" stroke-width="8"/>
+            <circle cx="50" cy="50" r="10" fill="currentColor"/>
+          </svg>
+          PDF Ninja
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#tools">Tools</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button id="theme-toggle">🌙</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="shapes">
+      <div class="shape" style="width:100px; height:100px; top:20%; left:10%;"></div>
+      <div class="shape" style="width:60px; height:60px; top:60%; left:85%; animation-delay: -5s;"></div>
+      <div class="shape" style="width:40px; height:40px; top:10%; left:70%; animation-delay: -2s;"></div>
+    </div>
+    <div class="container">
+      <div class="hero-content" data-animate>
+        <h1>Free PDF Tools Online — Fast, Secure & 100% Free</h1>
+        <p>PDF Ninja gives you 6 powerful free PDF tools right in your browser. No uploads to servers, no registration, no limits. Your files stay on your device.</p>
+        <div class="hero-btns">
+          <a href="#tools" class="btn btn-primary">Try Free Tools</a>
+          <a href="about.html" class="btn btn-outline">Learn More</a>
+        </div>
+        <div class="stats">
+          <div class="stat-item">
+            <h3 class="stat-number" data-target="6">0</h3>
+            <p>Free Tools</p>
+          </div>
+          <div class="stat-item">
+            <h3 class="stat-number" data-target="100" data-suffix="%">0</h3>
+            <p>Browser-Based</p>
+          </div>
+          <div class="stat-item">
+            <h3 class="stat-number" data-target="0">0</h3>
+            <p>File Uploads</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tools Grid -->
+  <section id="tools" class="section">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <h2>6 Free PDF Tools — No Signup Required</h2>
+        <p>PDF Ninja provides a comprehensive suite of free PDF tools designed to handle your documents with speed and privacy. Our online PDF tools work entirely in your browser, meaning your sensitive files never leave your device. Whether you need to merge, split, or compress PDFs, we offer a secure, no-upload alternative to traditional online editors. 100% free forever.</p>
+      </div>
+
+      <div class="tools-grid">
+        <!-- Merge -->
+        <div class="tool-card" data-animate data-open-tool="merge">
+          <span class="badge">Free</span>
+          <div class="tool-icon">📂</div>
+          <h3>Merge PDF Files Free</h3>
+          <p>Combine multiple PDF files into one document instantly. Drag, reorder, and merge PDFs online for free — no account needed.</p>
+          <button class="btn btn-primary">Open Tool</button>
+        </div>
+
+        <!-- Split -->
+        <div class="tool-card" data-animate data-open-tool="split">
+          <span class="badge">Free</span>
+          <div class="tool-icon">✂️</div>
+          <h3>Split PDF Online Free</h3>
+          <p>Extract specific pages or split a PDF into individual pages. Choose your page range and download split PDFs instantly.</p>
+          <button class="btn btn-primary">Open Tool</button>
+        </div>
+
+        <!-- Compress -->
+        <div class="tool-card" data-animate data-open-tool="compress">
+          <span class="badge">Free</span>
+          <div class="tool-icon">📉</div>
+          <h3>Compress PDF Free</h3>
+          <p>Reduce PDF file size without losing quality. Our free PDF compressor shrinks large PDFs for easy sharing.</p>
+          <button class="btn btn-primary">Open Tool</button>
+        </div>
+
+        <!-- To Images -->
+        <div class="tool-card" data-animate data-open-tool="to-images">
+          <span class="badge">Free</span>
+          <div class="tool-icon">🖼️</div>
+          <h3>PDF to Images Free</h3>
+          <p>Convert every PDF page to high-quality PNG or JPG images. Download all at once as a ZIP file, free.</p>
+          <button class="btn btn-primary">Open Tool</button>
+        </div>
+
+        <!-- Rotate -->
+        <div class="tool-card" data-animate data-open-tool="rotate">
+          <span class="badge">Free</span>
+          <div class="tool-icon">🔄</div>
+          <h3>Rotate PDF Pages Free</h3>
+          <p>Rotate one, some, or all pages in your PDF by 90°, 180°, or 270°. Fix orientation instantly for free.</p>
+          <button class="btn btn-primary">Open Tool</button>
+        </div>
+
+        <!-- Watermark -->
+        <div class="tool-card" data-animate data-open-tool="watermark">
+          <span class="badge">Free</span>
+          <div class="tool-icon">🏷️</div>
+          <h3>Add Watermark to PDF</h3>
+          <p>Protect your PDF documents by adding custom text watermarks. Control opacity, position, and font size — free online.</p>
+          <button class="btn btn-primary">Open Tool</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section features">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <h2>Why Use PDF Ninja's Free PDF Tools?</h2>
+      </div>
+      <div class="features-grid">
+        <div class="feature-item" data-animate>
+          <span class="feature-icon">🔒</span>
+          <h3>100% Private</h3>
+          <p>Files never leave your browser. No uploads, no servers, no data collection.</p>
+        </div>
+        <div class="feature-item" data-animate>
+          <span class="feature-icon">⚡</span>
+          <h3>Lightning Fast</h3>
+          <p>All processing happens locally on your device. No waiting for uploads.</p>
+        </div>
+        <div class="feature-item" data-animate>
+          <span class="feature-icon">📱</span>
+          <h3>Works Everywhere</h3>
+          <p>Use our free PDF tools on desktop, tablet, or mobile — any browser.</p>
+        </div>
+        <div class="feature-item" data-animate>
+          <span class="feature-icon">💰</span>
+          <h3>Always Free</h3>
+          <p>No hidden costs, no premium tiers, no limits. Completely free.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item" data-animate>
+          <button class="faq-question">Are these PDF tools really free? <span>+</span></button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Yes, PDF Ninja offers 100% free PDF tools. We don't have premium tiers or hidden costs. You can merge, split, and compress PDFs as much as you want without paying a dime.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" data-animate>
+          <button class="faq-question">Is my PDF data safe? <span>+</span></button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Absolutely. PDF Ninja is a privacy-first platform. Unlike other free PDF tools online, we do not upload your files to any server. All processing is done locally in your browser.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="#" class="logo">PDF Ninja</a>
+          <p>Slice Through PDFs Like a Ninja — Fast, Free & Secure. The ultimate suite of free PDF tools for everyone.</p>
+          <div class="social-links">
+            <a href="#">X</a>
+            <a href="#">FB</a>
+            <a href="#">LN</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Free PDF Tools</h4>
+          <ul>
+            <li><a href="#" data-open-tool="merge">Merge PDF</a></li>
+            <li><a href="#" data-open-tool="split">Split PDF</a></li>
+            <li><a href="#" data-open-tool="compress">Compress PDF</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Secure & Fast</h4>
+          <p>All processing happens locally. Your privacy is our priority. No file uploads, no storage, 100% browser-side.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 PDF Ninja. All rights reserved.</p>
+        <p>Made with ❤️ for PDF lovers worldwide</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal System Structure -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal">
+      <span class="close-modal">&times;</span>
+      <h2 id="modal-title">Tool Name</h2>
+      <div id="modal-tool-body">
+        <!-- Tool UI Injected Here -->
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <!-- Tool Logic Scripts -->
+  <script src="js/tools/merge.js"></script>
+  <script src="js/tools/split.js"></script>
+  <script src="js/tools/compress.js"></script>
+  <script src="js/tools/to-images.js"></script>
+  <script src="js/tools/rotate.js"></script>
+  <script src="js/tools/watermark.js"></script>
+</body>
+</html>
